@@ -1,5 +1,10 @@
 
-In this tutorial you will practice a taxonomic profiling example using [MetaPhlAn2](https://bitbucket.org/biobakery/metaphlan2/src/default/) and you will use [STAMP](http://kiwi.cs.dal.ca/Software/STAMP) to visualize the results.
+In this tutorial you will practice a taxonomic profiling example using [MetaPhlAn2](https://bitbucket.org/biobakery/metaphlan2/src/default/) and you will use [STAMP](http://kiwi.cs.dal.ca/Software/STAMP) to visualize the results. You can run MetaPhlAn on Proteus and download the output and import it in STAMP.
+
+load module:  
+
+`[proteus]$ module load python/2.7.13`  
+`[Proteus]$ module load bowtie2/2.2.5`  
 
 ## Download data on Proteus:
 `[Proteus]$ cp /mnt/HA/groups/rosenclassGrp/Students_SP19/metaphlan2_tutorial2.tgz ./`  
