@@ -19,7 +19,7 @@ See what the metadata looks like:
 Count how many samples are there:  
 `$ wc -l hmp_map.txt`  
 
-## Run MetaPhlAn2  
+## Run MetaPhlAn2:  
 
 Run MetaPhlAn2 on a single sample:  
 
@@ -39,7 +39,7 @@ Turn txt file into spf file so we can import it into STAMP:
 `$ less metaphlan_merged_all.spf `  
 
 # Statistical Analysis of Metagenomic Profiles([STAMP](http://kiwi.cs.dal.ca/Software/STAMP))
-## Install STAMP (Only support Python 2.7 and 3.3)
+## Install STAMP (Only support Python 2.7 and 3.3):
 
 Install PyQt4:  
 
