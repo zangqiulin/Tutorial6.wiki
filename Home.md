@@ -22,13 +22,13 @@ Count how many samples are there:
 ## Run MetaPhlAn2:  
 
 Run MetaPhlAn2 on a single sample:  
-
-`$ metaphlan2.py ./hmp_metagenomics/fastq/SRS011152.fastq --input_type fastq > SRS011152.txt`  
-`$ less SRS011152.txt`  
+`$ mkdir output`  
+`$ metaphlan2.py ./hmp_metagenomics/fastq/SRS011152.fastq --input_type fastq > output/SRS011152.txt`  
+`$ less output/SRS011152.txt`  
 
 Merge the outputs:
 
-`$ ./utils/merge_metaphlan_tables.py ./hmp_metagenomics/output/* > metaphlan_merged_all.txt`  
+`$ ./utils/merge_metaphlan_tables.py ./output/* > metaphlan_merged_all.txt`  
 `$ less metaphlan_merged_all.txt`  
 
 Turn txt file into spf file so we can import it into STAMP:  
