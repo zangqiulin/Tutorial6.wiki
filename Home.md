@@ -9,7 +9,7 @@ or
 `$ docker pull segatalab/metaphlan2 `  
 
 ## Download the data:
-`wget https://www.dropbox.com/s/l87mmmjs0fr85ir/hmp_metagenomics.zip `  
+`$ wget https://www.dropbox.com/s/l87mmmjs0fr85ir/hmp_metagenomics.zip `  
 `$ unzip hmp_metagenomics.zip`  
 `$ cd hmp_metagenomics`  
 
