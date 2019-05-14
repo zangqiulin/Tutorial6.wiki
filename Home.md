@@ -1,4 +1,4 @@
-# Welcome to the Tutorial6 wiki!
+
 In this tutorial you will practice a taxonomic profiling example using [MetaPhlAn2](https://bitbucket.org/biobakery/metaphlan2/src/default/) and you will use [STAMP](http://kiwi.cs.dal.ca/Software/STAMP) to visualize the results.
 
 # MetaPhlAn2
