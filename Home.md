@@ -1,42 +1,41 @@
 
 In this tutorial you will practice a taxonomic profiling example using [MetaPhlAn2](https://bitbucket.org/biobakery/metaphlan2/src/default/) and you will use [STAMP](http://kiwi.cs.dal.ca/Software/STAMP) to visualize the results.
 
-# MetaPhlAn2
-## Install MetaPhlAn2:
-`$ conda install metaphlan2`  
-or  
-`$ hg clone https://bitbucket.org/biobakery/metaphlan2 `  
-`$ docker pull segatalab/metaphlan2 `  
-
-## Download the data:
-`$ wget https://www.dropbox.com/s/l87mmmjs0fr85ir/hmp_metagenomics.zip `  
-`$ unzip hmp_metagenomics.zip`  
-`$ cd hmp_metagenomics`  
+## Download data on Proteus:
+`[Proteus]$ cp /mnt/HA/groups/rosenclassGrp/Students_SP19/metaphlan2_tutorial2.tgz ./`  
+`[Proteus]$ tar xzvf metaphlan2_tutorial2.tgz`  
+`[Proteus]$ cd metaphlan2_tutorial2/hmp_metagenomics`  
 
 See what the metadata looks like:  
-`$ less hmp_map.txt`  
+`[Proteus]$ less hmp_map.txt`  
 
 Count how many samples are there:  
-`$ wc -l hmp_map.txt`  
+`[Proteus]$ wc -l hmp_map.txt`  
 
 ## Run MetaPhlAn2:  
 
 Run MetaPhlAn2 on a single sample:  
-`$ mkdir output`  
-`$ metaphlan2.py ./hmp_metagenomics/fastq/SRS011152.fastq --input_type fastq > output/SRS011152.txt`  
-`$ less output/SRS011152.txt`  
+`[Proteus]$ cd ../metaphlan2`  
+`[Proteus]$ export PATH=``pwd``:$PATH`  
+`[Proteus]$ mkdir ../output`  
+`[Proteus]$ metaphlan2.py ../hmp_metagenomics/fastq/SRS011152.fastq --input_type fastq > ../output/SRS011152.txt`  
+`[Proteus]$ less ../output/SRS011152.txt`  
 
-Merge the outputs:
-
-`$ ./utils/merge_metaphlan_tables.py ./output/* > metaphlan_merged_all.txt`  
-`$ less metaphlan_merged_all.txt`  
+Merge the outputs:  
+`[Proteus]$ ./utils/merge_metaphlan_tables.py ../output/* > ../metaphlan_merged_all.txt`  
+`[Proteus]$ less ../metaphlan_merged_all.txt`  
 
 Turn txt file into spf file so we can import it into STAMP:  
+`[Proteus]$ cd ..`  
+`[Proteus]$ ./metaphlan2/microbiome_helper/metaphlan_to_stamp.pl ./metaphlan_merged_all.txt > metaphlan_merged_all.spf `  
+`[Proteus]$ awk '!/t__/ { print }' ./metaphlan_merged_all.spf > metaphlan_merged_all.spf `  
+`[Proteus]$ less metaphlan_merged_all.spf `  
 
-`$ git clone https://github.com/LangilleLab/microbiome_helper `  
-`$ ./microbiome_helper/metaphlan_to_stamp.pl metaphlan_merged_all.txt > metaphlan_merged_all.spf `  
-`$ awk '!/t__/ { print }' metaphlan_merged_all.spf > metaphlan_merged_all.spf `  
-`$ less metaphlan_merged_all.spf `  
+Download the spf file:  
+`$ curl -u <user_name> -O sftp://proteusa01.urcf.drexel.edu/~/metaphlan2_tutorial/metaphlan_merged_all.spf`  
+
+Download the metadata:  
+`$ curl -u <user_name> -O sftp://proteusa01.urcf.drexel.edu/~/metaphlan2_tutorial/hmp_metagenomics/hmp_map.txt`  
 
 # Statistical Analysis of Metagenomic Profiles([STAMP](http://kiwi.cs.dal.ca/Software/STAMP))
 ## Install STAMP (Only support Python 2.7 and 3.3):
