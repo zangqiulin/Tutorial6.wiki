@@ -3,11 +3,11 @@ In this tutorial you will practice a taxonomic profiling example using [MetaPhlA
 
 load module:  
 
-`[proteus]$ module load python/2.7.13`  
+[proteus]$ `module load python/2.7.13`  
 `[Proteus]$ module load bowtie2/2.2.5`  
 
 ## Download data on Proteus:
-`[Proteus]$ cp /mnt/HA/groups/rosenclassGrp/Students_SP19/metaphlan2_tutorial2.tgz ./`  
+[Proteus]$ `cp /mnt/HA/groups/rosenclassGrp/Students_SP19/metaphlan2_tutorial.tgz ./`  
 `[Proteus]$ tar xzvf metaphlan2_tutorial2.tgz`  
 `[Proteus]$ cd metaphlan2_tutorial2/hmp_metagenomics`  
 
