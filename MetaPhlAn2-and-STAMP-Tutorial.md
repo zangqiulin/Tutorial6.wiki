@@ -7,14 +7,24 @@ In this tutorial you will practice a taxonomic profiling example using [MetaPhlA
 `[Proteus]$ cd metaphlan2_tutorial2/hmp_metagenomics`  
 
 See what the metadata looks like:  
+
 `[Proteus]$ less hmp_map.txt`  
 
 Count how many samples are there:  
+
 `[Proteus]$ wc -l hmp_map.txt`  
+
+
+There is only one sample data in the **fastq** file to give you a taste of how MetaPhlAn works. You can click [here](https://www.dropbox.com/s/l87mmmjs0fr85ir/hmp_metagenomics.zip?dl=1) or run  
+
+`wget https://www.dropbox.com/s/l87mmmjs0fr85ir/hmp_metagenomics.zip`
+
+to download all the 30 fastq files.
 
 ## Run MetaPhlAn2:  
 
 Run MetaPhlAn2 on a single sample:  
+
 `[Proteus]$ cd ../metaphlan2`  
 `[Proteus]$ export PATH=``pwd``:$PATH`  
 `[Proteus]$ mkdir ../output`  
