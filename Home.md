@@ -22,7 +22,7 @@ Run MetaPhlAn2 on a single sample:
 `[Proteus]$ less ../output/SRS011152.txt`  
 
 Merge the outputs:  
-`[Proteus]$ ./utils/merge_metaphlan_tables.py ../output/* > ../metaphlan_merged_all.txt`  
+`[Proteus]$ ./utils/merge_metaphlan_tables.py ../hmp_metagenomics/metaphlan_precalculate/* > ../metaphlan_merged_all.txt`  
 `[Proteus]$ less ../metaphlan_merged_all.txt`  
 
 Turn txt file into spf file so we can import it into STAMP:  
