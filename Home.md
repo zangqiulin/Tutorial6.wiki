@@ -52,3 +52,9 @@ Install STAMP:
 
 ## Start STAMP:   
 `$ STAMP`  
+
+Click 'File -> Load data...'. In the 'Profile file' column, select 'metaphlan_merged_all.spf'.  
+In the 'Group metadata' column, select 'hmp_map.txt'.  
+Change 'Profile level' to 'Species', you will see the PCA plots.  
+Change 'Group field' on the right hand to 'body_site', see the PCA plots by body sites.  
+You can hange 'PCA plot' selection to view bar plot, box plot etc.
